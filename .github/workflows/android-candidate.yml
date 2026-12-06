@@ -24,8 +24,15 @@ jobs:
         with:
           gradle-version: '8.9'
           cache-disabled: true
-      - name: Install SDK platform
-        run: sdkmanager 'platforms;android-35' 'build-tools;35.0.0'
+      - name: Install SDK platform and verify build environment
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p ci-evidence
+          command -v sdkmanager
+          sdkmanager --version
+          sdkmanager --install 'platforms;android-35' 'build-tools;35.0.0' 2>&1 | tee ci-evidence/sdk-install.txt
+          bash tools/check_build_environment.sh 2>&1 | tee ci-evidence/environment.txt
       - name: JVM checks and Android build
         shell: bash
         run: |
