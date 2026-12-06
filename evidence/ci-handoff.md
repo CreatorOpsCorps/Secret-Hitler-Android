@@ -1,0 +1,13 @@
+# CI handoff — current build candidate
+
+Baseline archive: Secret_Hitler_Android_v0.2_source.zip. Imported Git revision: 3a4f5b70716fb729751150950a571b973b94501e.
+
+Local JVM verification: Kotlin 1.9.0, Java 21, JVM target 17. Both GameChecks and BotChecks executed and passed; exact output in engine-tests.txt and bot-tests.txt. Android project pins Kotlin 2.0.21/JDK 17, so these are not substitutes for the Gradle CI run.
+
+Source configuration: tools/check_source.py executed successfully. Manual inspection: source manifest declares no permissions, one exported launcher, backup/cleartext disabled; MainActivity uses FLAG_SECURE and resets private exposure on pause; secrets live in RAM. Local shared-device participants and host must be trusted. No claim of runtime privacy, dependency or full security qualification. The packaged JMC security scanner was not mounted as an executable local script; narrow independent source configuration check used instead. APK, merged manifest, signer, advisory scan and device gates NOT RUN.
+
+GitHub connected account: CreatorOpsCorps. Exact proposed repository lookup CreatorOpsCorps/Secret-Hitler-Android returned API 404; installed repository search for secret hitler returned no repositories. Available GitHub connector includes commit/branch/tree/ref and CI inspection operations, but no repository creation operation. No GitHub write performed. Local environment has neither Gradle nor Android SDK; direct download probes for services.gradle.org and dl.google.com failed with curl error 6 (DNS resolution). Direct git ls-remote to github.com failed with DNS resolution. No configured Git credential helper or named GitHub token environment variable observed. Do not expose credentials or use another project repository.
+
+Workflow action tags resolved via GitHub commit lookup: checkout v4.2.2 = 11bd71901bbe5b1630ceea73d27597364c9af683; setup-java v4.7.1 = c5195efecf7bdfc987ee8bae7a71cb8b11521c00; gradle/actions v4.4.2 = 017a9effdb900e5b5b2fddfb590a105619dca3c3; upload-artifact v4.6.2 = ea165f8d65b6e75b540449e92b4886f43607fa02. YAML parsed locally; no GitHub execution yet. Official AGP 8.7 compatibility: https://developer.android.com/build/releases/agp-8-7-0-release-notes .
+
+Resume: create a private repository with initialized main and grant connected GitHub app access. Commit current candidate source and workflow to authorized main or build branch without overwriting unrelated files. Inspect actual push-triggered run, repair errors, rerun, download artifact, verify APK and evidence, then install on emulator or physical device. No release or app-store publication authorized. Debug APK will not qualify as signed production release.

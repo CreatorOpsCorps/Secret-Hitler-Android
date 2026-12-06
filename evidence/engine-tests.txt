@@ -1,0 +1,1 @@
+PASS: 1500 seeded matches; 582435 assertions; endings=[Hitler elected Chancellor, Six Fascist policies, Hitler executed, Five Liberal policies]; powers=[PEEK, EXECUTE, INVESTIGATE, SPECIAL_ELECTION]; accepted veto=208; rejected veto=201; chaos=129

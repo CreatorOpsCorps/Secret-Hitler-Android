@@ -1,0 +1,1 @@
+PASS: 720 matches (all-bot=252, solo-seat harness=234, mixed-seat harness=234); 71590 actions; 345492 assertions; outcomes={Hitler executed=168, Hitler elected Chancellor=299, Five Liberal policies=220, Six Fascist policies=33}; human roles=[LIBERAL, FASCIST, HITLER]; phases=[ROLES, NOMINATE, VOTE, PRESIDENT_DISCARD, CHANCELLOR_ENACT, EXECUTIVE, SECRET_RESULT, VETO_RESPONSE]

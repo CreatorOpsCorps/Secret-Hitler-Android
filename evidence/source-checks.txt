@@ -1,0 +1,2 @@
+PASS: source manifest, launcher, no declared permissions, backup/cleartext flags, private-screen configuration, CI token scope, 5 pinned action references
+LIMIT: no merged manifest, APK, dynamic privacy, transitive dependency or vulnerability verification in this check
