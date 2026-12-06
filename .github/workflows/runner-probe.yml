@@ -1,0 +1,15 @@
+name: Runner startup probe
+on:
+  push:
+    branches: [build/runner-recovery]
+  workflow_dispatch:
+permissions: {}
+jobs:
+  startup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Verify shell execution
+        run: |
+          echo RUNNER_STARTUP_OK
+          uname -s
